@@ -1,0 +1,11 @@
+# Generated output
+*.xlsx
+*.xlsm
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Claude Code settings
+.claude/
